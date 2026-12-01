@@ -1,5 +1,5 @@
 sectionHeading,,incidentType,location,description,displayAlert
-"Traffic reports will resume on Tuesday, Dec. 1 at 4 p.m.",,,,,
+,,,,,
 ,,,,,
 ,,Injury Collision:,,,
 ,,Injury Collision:,,,
@@ -14,6 +14,6 @@ sectionHeading,,incidentType,location,description,displayAlert
 ,,Traffic Hazard:,,,
 ,,Traffic Hazard:,,,
 ,,,,,
-,,Stalled Vehicle:,,,
+,,Stalled Vehicle:,Lane Allen Road at Clays Mill Road,The left turn lane is blocked.,
 ,,,,,
 ,,Cells.EntireColumn.AutoFit,,,
