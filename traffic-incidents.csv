@@ -1,8 +1,8 @@
 sectionHeading,,incidentType,location,description,displayAlert
-"Traffic reports will resume on Tuesday, Dec. 8 at 4 p.m.",,,,,
+,,,,,
 ,,,,,
 ,,Injury Collision:,,,
-,,Injury Collision:,,,
+,,Injury Collision:,Sandersville Road at Greendale Road,Various lanes are reportedly blocked.,
 ,,,,,
 ,,Non-Injury Collision:,,,
 ,,Non-Injury Collision:,,,
@@ -14,6 +14,6 @@ sectionHeading,,incidentType,location,description,displayAlert
 ,,Traffic Hazard:,,,
 ,,,,,
 ,,Stalled Vehicle:,,,
-,,Stalled Vehicle:,,,
+,,Stalled Vehicle:,Inner loop New Circle Road at Old Paris Road,The turn lane is blocked.,
 ,,,,,
 ,,Cells.EntireColumn.AutoFit,,,
