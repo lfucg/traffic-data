@@ -1,5 +1,5 @@
 sectionHeading,,incidentType,location,description,displayAlert
-,,,,,
+"Traffic reports will resume on Tuesday, Dec. 15 at 4 p.m.",,,,,
 ,,,,,
 ,,NOTICE:,"Due to computer network issues within Lexington Public Safety, the Lexington Traffic Management Center will provide updates as information becomes available.",,
 ,,NOTICE:,We apologize for the inconvenience.  Lexington Public Safety actively continues responding to calls.,,
@@ -15,6 +15,7 @@ sectionHeading,,incidentType,location,description,displayAlert
 ,,,,,
 ,,Traffic Advisory:,,,
 ,,,,,
-,,Stalled Vehicle:,Inbound Harrodsburg Road at Clays Mill Road,The right lane is blocked.,
+,,,,,
+,,Stalled Vehicle:,,,
 ,,,,,
 ,,Cells.EntireColumn.AutoFit,,,
