@@ -1,5 +1,5 @@
 sectionHeading,,incidentType,location,description,displayAlert
-,,,,,
+No delays due to traffic incidents.,,,,,
 ,,,,,
 ,,NOTICE:,"Due to computer network issues within Lexington Public Safety, traffic updates may be limited.  Updates will be provided as efficiently as possible.",,
 ,,NOTICE:,We apologize for the inconvenience.  Lexington Public Safety actively continues responding to calls.,,
@@ -13,7 +13,7 @@ sectionHeading,,incidentType,location,description,displayAlert
 ,,,,,
 ,,Traffic Signals on Flash:,,,
 ,,,,,
-,,Traffic Hazard:,Rosemont Garden at the railroad crossing,Crossing arms down with no train.  Norfolk Southern technicians have been notified.,
+,,Traffic Hazard:,,,
 ,,,,,
 ,,,,,
 ,,Stalled Vehicle:,,,
