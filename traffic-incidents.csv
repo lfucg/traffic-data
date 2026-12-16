@@ -1,13 +1,10 @@
 sectionHeading,,incidentType,location,description,displayAlert
-,,,,,
+"Traffic reports will resume on Wednesday, Dec. 16 at 4 p.m.",,,,,
 ,,,,,
 ,,NOTICE:,"Due to computer network issues within Lexington Public Safety, traffic updates may be limited.  Updates will be provided as efficiently as possible.",,
 ,,NOTICE:,We apologize for the inconvenience.  Lexington Public Safety actively continues responding to calls.,,
 ,,,,,
-,,NWS Winter Weather Advisory:,"In effect until Wednesday, Dec. 16 at 9 a.m.  Use added caution due to possibly slick roadway conditions.",,
-,,NWS Winter Weather Advisory:,"Slow down, plan for extra commute time, and increase following distances.",,
-,,,,,
-,,Injury Collision:,Russell Cave Road at the I-75 overpass,The overpass is shut down due to the collision as well as icy conditions.,x
+,,Traffic Alert:,Russell Cave Road at the I-75 overpass,The overpass is shut down due to icy conditions.,x
 ,,,,,
 ,,Non-Injury Collision:,,,
 ,,Non-Injury Collision:,,,
@@ -17,8 +14,6 @@ sectionHeading,,incidentType,location,description,displayAlert
 ,,,,,
 ,,Traffic Hazard:,,,
 ,,,,,
-,,,,,
 ,,Stalled Vehicle:,,,
 ,,,,,
-,,I-64W at the 41.8 MM in Shelby Co:,One lane is blocked due to a collision.,,
 ,,Cells.EntireColumn.AutoFit,,,
