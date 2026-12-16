@@ -1,11 +1,11 @@
 sectionHeading,,incidentType,location,description,displayAlert
-"Traffic reports will resume on Wednesday, Dec. 16 at 4 p.m.",,,,,
+,,,,,
 ,,,,,
 ,,NOTICE:,"Due to computer network issues within Lexington Public Safety, traffic updates may be limited.  Updates will be provided as efficiently as possible.",,
 ,,NOTICE:,We apologize for the inconvenience.  Lexington Public Safety actively continues responding to calls.,,
 ,,,,,
 ,,Injury Collision:,,,
-,,Injury Collision:,,,
+,,Injury Collision:,Inbound Nicholasville Road at Jesselin Drive,One vehicle on its side.  Jesselin Drive is shut down and inbound Nicholasville Road is down to one lane.,x
 ,,,,,
 ,,Non-Injury Collision:,,,
 ,,Non-Injury Collision:,,,
@@ -15,6 +15,6 @@ sectionHeading,,incidentType,location,description,displayAlert
 ,,,,,
 ,,Traffic Hazard:,,,
 ,,,,,
-,,Stalled Vehicle:,,,
+,,Stalled Vehicle:,Polo Club Blvd at Man o War Blvd.,,
 ,,,,,
 ,,Cells.EntireColumn.AutoFit,,,
