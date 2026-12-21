@@ -1,8 +1,8 @@
 sectionHeading,,incidentType,location,description,displayAlert
-"Traffic reports will resume on Monday, Dec. 21 at 4 p.m.",,,,,
+,,,,,
 ,,,,,
 ,,Injury Collision:,,,
-,,Injury Collision:,,,
+,,Injury Collision:,Outer loop New Circle Road between Nicholasville Road and Tates Creek Road,One lane is blocked.,
 ,,,,,
 ,,,,,
 ,,Non-Injury Collision:,,,
@@ -18,4 +18,4 @@ sectionHeading,,incidentType,location,description,displayAlert
 ,,NOTICE:,"Due to computer network issues within Lexington Public Safety, traffic updates may be limited.  Updates will be provided as effectively and efficiently as possible.",,
 ,,NOTICE:,We apologize for the inconvenience.  Lexington Public Safety actively continues responding to calls and is working on resolving the issue as soon as possible.,,
 ,,,,,
-,,`,,,
+,,Cells.EntireColumn.AutoFit,,,
