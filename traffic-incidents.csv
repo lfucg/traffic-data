@@ -1,5 +1,7 @@
 sectionHeading,,incidentType,location,description,displayAlert
-"Traffic reports will resume on Monday, Dec. 21 at 6:30 a.m.",,,,,
+,,,,,
+,,,,,
+,,Traffic Alert for I-64W:,The roadway is shut down at the northern split due to an overturned semi at the 70 MM in Scott Co,,x
 ,,,,,
 ,,Injury Collision:,,,
 ,,Injury Collision:,,,
@@ -18,4 +20,4 @@ sectionHeading,,incidentType,location,description,displayAlert
 ,,NOTICE:,"Due to computer network issues within Lexington Public Safety, traffic updates may be limited.  Updates will be provided as effectively and efficiently as possible.",,
 ,,NOTICE:,We apologize for the inconvenience.  Lexington Public Safety actively continues responding to calls and is working on resolving the issue as soon as possible.,,
 ,,,,,
-,,Cells.EntireColumn.AutoFit,,,
+,,`,,,
